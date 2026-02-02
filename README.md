@@ -1,4 +1,4 @@
-# generalized-clinical-app
+# generalized clinical app
 The R script for a general Shiny app set up for logistic and survival regression. Made easy to use for clinicians and researchers alike!
 
 Researchers at Thomas Jefferson Univeristy Hospital are not just passionate about doing interesting clinical work but also making that work accessible at the bedside which is why we created our own app. However, we also wanted to share this with others so more research can more easily be brought to the patient's bedside.
