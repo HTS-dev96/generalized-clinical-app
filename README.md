@@ -9,4 +9,4 @@ Having an understanding of HTML or R can be beneficial but is not required. Ther
 
 Mastering Shiny (Free Textbook): https://mastering-shiny.org/
 
-Additionally, generative AI has been getting better and better at coding. Of the current options we believe Claude AI is the best for coding purposes.
+Additionally, generative AI has been getting better and better at coding. Of the current options we believe Claude AI (https://claude.ai/) is the best for coding purposes.
