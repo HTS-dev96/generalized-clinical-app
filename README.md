@@ -7,4 +7,6 @@ There are additional notes within the script to help you understand what the cod
 
 Having an understanding of HTML or R can be beneficial but is not required. There are many helpful tools to learn how to create a shiny app. We have posted some links below:
 
-Mastering https://mastering-shiny.org/
+Mastering Shiny (Free Textbook): https://mastering-shiny.org/
+
+Additionally, generative AI has been getting better and better at coding. Of the current options we believe Claude AI is the best for coding purposes.
